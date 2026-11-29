@@ -1,0 +1,890 @@
+{
+  "normal": {
+    "name": "模座检修 · 六件锻坯改用库存",
+    "query": "替代",
+    "as_of": "2026-11-29T10:00:00+08:00",
+    "order": {
+      "id": "ZF-MJ-1129-026",
+      "grade": "D2",
+      "form": "圆棒",
+      "cross": [
+        6,
+        6
+      ],
+      "unit": "cm",
+      "length": 18.6,
+      "quantity": 6,
+      "tolerance_mm": 14,
+      "machining_mm": 4,
+      "saw_kerf_mm": 4,
+      "latest_release": "2026-11-29T18:00:00+08:00",
+      "critical": false,
+      "furnace": "H-F2"
+    },
+    "certificates": [
+      {
+        "heat": "24-D52",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 1,
+        "grade": "SKD11",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P29",
+        "version": 1,
+        "grade": "CR12MOV",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-W18",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-F48",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-11-29T11:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 2,
+        "grade": "SKD11",
+        "status": "撤销",
+        "announced": "2026-11-29T12:45:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      }
+    ],
+    "material_bands": {
+      "D2": {
+        "carbon_pct": [
+          1.36,
+          1.58
+        ],
+        "hardness_hb": [
+          220,
+          270
+        ]
+      },
+      "SKD11": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          225,
+          280
+        ]
+      },
+      "CR12MOV": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          230,
+          285
+        ]
+      }
+    },
+    "substitutions": [
+      {
+        "original": "D2",
+        "alternate": "SKD11",
+        "rating": 4,
+        "approval": "HT-062",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "SKD11",
+        "alternate": "CR12MOV",
+        "rating": 5,
+        "approval": "HT-077",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": false
+      },
+      {
+        "original": "CR12MOV",
+        "alternate": "D2",
+        "rating": 2,
+        "approval": "HT-064",
+        "added_hours": 1,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "D2",
+        "alternate": "H13",
+        "rating": 9,
+        "approval": "HT-012",
+        "added_hours": 4,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2026-11-29T09:59:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      }
+    ],
+    "inventory": [
+      {
+        "id": "RM-14",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 71 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          71,
+          71
+        ],
+        "length": 826,
+        "clamp": 26,
+        "stock": 4,
+        "reserved": 1,
+        "lot": "东库 A-14",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-33",
+        "heat": "25-P22",
+        "grade": "SKD11",
+        "title": "25-P22 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 728,
+        "clamp": 26,
+        "stock": 5,
+        "reserved": 3,
+        "lot": "东库 A-33",
+        "ready": "2026-11-29T11:15:00+08:00"
+      },
+      {
+        "id": "RM-07",
+        "heat": "25-P29",
+        "grade": "CR12MOV",
+        "title": "25-P29 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 690,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-07",
+        "ready": "2026-11-29T15:00:00+08:00"
+      },
+      {
+        "id": "RM-51",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 73 毫米余料",
+        "shape": "方坯",
+        "cross_mm": [
+          73,
+          75
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-51",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-57",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 63 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          63,
+          63
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-57",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-55",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 503,
+        "clamp": 26,
+        "stock": 1,
+        "reserved": 0,
+        "lot": "东库 A-55",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-03",
+        "heat": "24-F48",
+        "grade": "D2",
+        "title": "24-F48 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 838,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-03",
+        "ready": "2026-11-29T08:00:00+08:00"
+      }
+    ]
+  },
+  "edge": {
+    "name": "签发撤销后复核 · 仅保留原牌号",
+    "query": "原牌号 同形状",
+    "as_of": "2026-11-29T13:00:00+08:00",
+    "order": {
+      "id": "ZF-MJ-1129-026",
+      "grade": "D2",
+      "form": "圆棒",
+      "cross": [
+        6,
+        6
+      ],
+      "unit": "cm",
+      "length": 18.6,
+      "quantity": 6,
+      "tolerance_mm": 14,
+      "machining_mm": 4,
+      "saw_kerf_mm": 4,
+      "latest_release": "2026-11-29T18:00:00+08:00",
+      "critical": false,
+      "furnace": "H-F2"
+    },
+    "certificates": [
+      {
+        "heat": "24-D52",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 1,
+        "grade": "SKD11",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P29",
+        "version": 1,
+        "grade": "CR12MOV",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-W18",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-F48",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-11-29T11:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 2,
+        "grade": "SKD11",
+        "status": "撤销",
+        "announced": "2026-11-29T12:45:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      }
+    ],
+    "material_bands": {
+      "D2": {
+        "carbon_pct": [
+          1.36,
+          1.58
+        ],
+        "hardness_hb": [
+          220,
+          270
+        ]
+      },
+      "SKD11": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          225,
+          280
+        ]
+      },
+      "CR12MOV": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          230,
+          285
+        ]
+      }
+    },
+    "substitutions": [
+      {
+        "original": "D2",
+        "alternate": "SKD11",
+        "rating": 4,
+        "approval": "HT-062",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "SKD11",
+        "alternate": "CR12MOV",
+        "rating": 5,
+        "approval": "HT-077",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": false
+      },
+      {
+        "original": "CR12MOV",
+        "alternate": "D2",
+        "rating": 2,
+        "approval": "HT-064",
+        "added_hours": 1,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "D2",
+        "alternate": "H13",
+        "rating": 9,
+        "approval": "HT-012",
+        "added_hours": 4,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2026-11-29T09:59:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      }
+    ],
+    "inventory": [
+      {
+        "id": "RM-14",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 71 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          71,
+          71
+        ],
+        "length": 826,
+        "clamp": 26,
+        "stock": 4,
+        "reserved": 1,
+        "lot": "东库 A-14",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-33",
+        "heat": "25-P22",
+        "grade": "SKD11",
+        "title": "25-P22 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 728,
+        "clamp": 26,
+        "stock": 5,
+        "reserved": 3,
+        "lot": "东库 A-33",
+        "ready": "2026-11-29T11:15:00+08:00"
+      },
+      {
+        "id": "RM-07",
+        "heat": "25-P29",
+        "grade": "CR12MOV",
+        "title": "25-P29 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 690,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-07",
+        "ready": "2026-11-29T15:00:00+08:00"
+      },
+      {
+        "id": "RM-51",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 73 毫米余料",
+        "shape": "方坯",
+        "cross_mm": [
+          73,
+          75
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-51",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-57",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 63 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          63,
+          63
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-57",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-55",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 503,
+        "clamp": 26,
+        "stock": 1,
+        "reserved": 0,
+        "lot": "东库 A-55",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-03",
+        "heat": "24-F48",
+        "grade": "D2",
+        "title": "24-F48 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 838,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-03",
+        "ready": "2026-11-29T08:00:00+08:00"
+      }
+    ]
+  },
+  "empty": {
+    "name": "备件批量增加 · 仓储余料不能整批供给",
+    "query": "替代",
+    "as_of": "2026-11-29T10:00:00+08:00",
+    "order": {
+      "id": "ZF-MJ-1129-026",
+      "grade": "D2",
+      "form": "圆棒",
+      "cross": [
+        6,
+        6
+      ],
+      "unit": "cm",
+      "length": 18.6,
+      "quantity": 20,
+      "tolerance_mm": 14,
+      "machining_mm": 4,
+      "saw_kerf_mm": 4,
+      "latest_release": "2026-11-29T18:00:00+08:00",
+      "critical": true,
+      "furnace": "H-F2"
+    },
+    "certificates": [
+      {
+        "heat": "24-D52",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 1,
+        "grade": "SKD11",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P29",
+        "version": 1,
+        "grade": "CR12MOV",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-W18",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "二级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "24-F48",
+        "version": 1,
+        "grade": "D2",
+        "status": "可用",
+        "announced": "2026-11-18T09:00:00+08:00",
+        "expires": "2026-11-29T11:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      },
+      {
+        "heat": "25-P22",
+        "version": 2,
+        "grade": "SKD11",
+        "status": "撤销",
+        "announced": "2026-11-29T12:45:00+08:00",
+        "expires": "2026-12-25T16:00:00+08:00",
+        "hardness": 243,
+        "carbon_pct": 1.41,
+        "ultrasonic": "一级",
+        "lab": "东线材料试验室"
+      }
+    ],
+    "material_bands": {
+      "D2": {
+        "carbon_pct": [
+          1.36,
+          1.58
+        ],
+        "hardness_hb": [
+          220,
+          270
+        ]
+      },
+      "SKD11": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          225,
+          280
+        ]
+      },
+      "CR12MOV": {
+        "carbon_pct": [
+          1.39,
+          1.6
+        ],
+        "hardness_hb": [
+          230,
+          285
+        ]
+      }
+    },
+    "substitutions": [
+      {
+        "original": "D2",
+        "alternate": "SKD11",
+        "rating": 4,
+        "approval": "HT-062",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "SKD11",
+        "alternate": "CR12MOV",
+        "rating": 5,
+        "approval": "HT-077",
+        "added_hours": 2,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": false
+      },
+      {
+        "original": "CR12MOV",
+        "alternate": "D2",
+        "rating": 2,
+        "approval": "HT-064",
+        "added_hours": 1,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2027-01-31T18:00:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      },
+      {
+        "original": "D2",
+        "alternate": "H13",
+        "rating": 9,
+        "approval": "HT-012",
+        "added_hours": 4,
+        "valid_from": "2026-11-01T08:30:00+08:00",
+        "valid_until": "2026-11-29T09:59:00+08:00",
+        "furnace": "H-F2",
+        "critical_allowed": true
+      }
+    ],
+    "inventory": [
+      {
+        "id": "RM-14",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 71 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          71,
+          71
+        ],
+        "length": 826,
+        "clamp": 26,
+        "stock": 4,
+        "reserved": 1,
+        "lot": "东库 A-14",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-33",
+        "heat": "25-P22",
+        "grade": "SKD11",
+        "title": "25-P22 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 728,
+        "clamp": 26,
+        "stock": 5,
+        "reserved": 3,
+        "lot": "东库 A-33",
+        "ready": "2026-11-29T11:15:00+08:00"
+      },
+      {
+        "id": "RM-07",
+        "heat": "25-P29",
+        "grade": "CR12MOV",
+        "title": "25-P29 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 690,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-07",
+        "ready": "2026-11-29T15:00:00+08:00"
+      },
+      {
+        "id": "RM-51",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 73 毫米余料",
+        "shape": "方坯",
+        "cross_mm": [
+          73,
+          75
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-51",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-57",
+        "heat": "24-W18",
+        "grade": "D2",
+        "title": "24-W18 炉 · 63 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          63,
+          63
+        ],
+        "length": 926,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-57",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-55",
+        "heat": "24-D52",
+        "grade": "D2",
+        "title": "24-D52 炉 · 72 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          72,
+          72
+        ],
+        "length": 503,
+        "clamp": 26,
+        "stock": 1,
+        "reserved": 0,
+        "lot": "东库 A-55",
+        "ready": "2026-11-29T08:00:00+08:00"
+      },
+      {
+        "id": "RM-03",
+        "heat": "24-F48",
+        "grade": "D2",
+        "title": "24-F48 炉 · 70 毫米余料",
+        "shape": "圆棒",
+        "cross_mm": [
+          70,
+          70
+        ],
+        "length": 838,
+        "clamp": 26,
+        "stock": 3,
+        "reserved": 0,
+        "lot": "东库 A-03",
+        "ready": "2026-11-29T08:00:00+08:00"
+      }
+    ]
+  }
+}
