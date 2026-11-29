@@ -20,3 +20,8 @@ MODULES = {'billet_request': {'label': '锻件用料单',
  'forge_pick': {'label': '工艺放行建议',
                 'purpose': '跨模块核对单炉批锯切、审批链和执行时刻，给出放行优先队列',
                 'core': 'release_rank.py'}}
+
+# 排程是跨工单入口，不进入单工单逐阶段回放。
+SHIFT_MODULE = {'label': '同班热处理放行单',
+                'purpose': '按炉次剩余炉位合排同班工单，冲突时裁定换线或等下一炉',
+                'core': 'planner.py'}

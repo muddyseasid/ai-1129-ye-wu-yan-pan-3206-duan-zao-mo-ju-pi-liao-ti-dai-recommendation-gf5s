@@ -21,5 +21,9 @@ def run(case,prior):
     valid,rejected = classify(sheets,fallback | current,hours)
     alternative = {heat:[asdict(route) for route in options[row['grade']] if route.extra_hours<=hours]
                    for heat,row in sheets.items() if heat in valid}
+    # 未按投炉时限截断的非劣路线，供同班排程判断“能否等下一炉走低风险路线”。
+    route_options = {heat:[asdict(route) for route in options[row['grade']]]
+                     for heat,row in sheets.items() if row['grade'] in options}
     return {'paths':{key:asdict(route) for key,route in valid.items()},'rejected':rejected,
-            'reachable_grades':sorted(options),'alternate_paths':alternative,'invalid':invalid}
+            'reachable_grades':sorted(options),'alternate_paths':alternative,'route_options':route_options,
+            'invalid':invalid}

@@ -1,0 +1,429 @@
+{
+  "day": {
+    "shift": "白班",
+    "as_of": "2026-11-29T09:00:00+08:00",
+    "previous_release": {
+      "version": 7,
+      "published_at": "2026-11-28T17:30:00+08:00",
+      "status": "已发布",
+      "entries": [
+        {
+          "order_id": "ZF-MJ-1128-019",
+          "run_id": "H-F2-B-00",
+          "shift": "白班",
+          "slot": 0,
+          "candidate_id": "RM-96",
+          "release_at": "2026-11-29T10:00:00+08:00"
+        }
+      ]
+    },
+    "orders": [
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-026",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        }
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-027",
+          "latest_release": "2026-11-29T13:30:00+08:00"
+        },
+        "include_inventory": [
+          "RM-14",
+          "RM-55"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-028",
+          "latest_release": "2026-11-29T13:30:00+08:00"
+        },
+        "include_inventory": [
+          "RM-07"
+        ],
+        "substitutions": [
+          {
+            "original": "D2",
+            "alternate": "SKD11",
+            "rating": 4,
+            "approval": "HT-062",
+            "added_hours": 2,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "SKD11",
+            "alternate": "CR12MOV",
+            "rating": 5,
+            "approval": "HT-077",
+            "added_hours": 2,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": false
+          },
+          {
+            "original": "CR12MOV",
+            "alternate": "D2",
+            "rating": 2,
+            "approval": "HT-064",
+            "added_hours": 1,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "D2",
+            "alternate": "H13",
+            "rating": 9,
+            "approval": "HT-012",
+            "added_hours": 4,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2026-11-29T09:59:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "D2",
+            "alternate": "CR12MOV",
+            "rating": 12,
+            "approval": "HT-099",
+            "added_hours": 0,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          }
+        ],
+        "inventory_overrides": [
+          {
+            "id": "RM-07",
+            "ready": "2026-11-29T11:00:00+08:00"
+          }
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-029",
+          "latest_release": "2026-11-29T13:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-51",
+          "RM-57"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-030",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-03"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-031",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-14"
+        ],
+        "inventory_overrides": [
+          {
+            "id": "RM-14",
+            "stock": 4,
+            "reserved": 2
+          }
+        ]
+      }
+    ],
+    "furnace_runs": [
+      {
+        "id": "H-F2-B-00",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T08:00:00+08:00",
+        "end": "2026-11-29T10:00:00+08:00",
+        "slots": 1,
+        "state": "已开炉",
+        "booked": [
+          {
+            "order_id": "ZF-MJ-1128-019",
+            "slot": 0,
+            "candidate_id": "RM-96",
+            "release_at": "2026-11-29T10:00:00+08:00"
+          }
+        ]
+      },
+      {
+        "id": "H-F2-B-01",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T12:30:00+08:00",
+        "end": "2026-11-29T13:30:00+08:00",
+        "slots": 2,
+        "state": "待开炉",
+        "booked": []
+      },
+      {
+        "id": "H-F2-B-02",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T14:00:00+08:00",
+        "end": "2026-11-29T17:00:00+08:00",
+        "slots": 1,
+        "state": "待开炉",
+        "booked": []
+      },
+      {
+        "id": "H-F2-B-03",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T18:00:00+08:00",
+        "end": "2026-11-29T21:00:00+08:00",
+        "slots": 1,
+        "state": "待开炉",
+        "booked": []
+      }
+    ]
+  },
+  "night": {
+    "shift": "夜班",
+    "as_of": "2026-11-29T19:00:00+08:00",
+    "orders": [
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-041",
+          "latest_release": "2026-11-30T03:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-14"
+        ]
+      }
+    ],
+    "furnace_runs": [
+      {
+        "id": "H-F2-N-01",
+        "furnace": "H-F2",
+        "shift": "夜班",
+        "start": "2026-11-29T20:00:00+08:00",
+        "end": "2026-11-30T00:00:00+08:00",
+        "slots": 2,
+        "state": "待开炉",
+        "booked": []
+      }
+    ]
+  },
+  "failed": {
+    "shift": "白班",
+    "as_of": "2026-11-29T09:00:00+08:00",
+    "previous_release": {
+      "version": 7,
+      "published_at": "2026-11-28T17:30:00+08:00",
+      "status": "已发布",
+      "entries": [
+        {
+          "order_id": "ZF-MJ-1128-019",
+          "run_id": "H-F2-B-00",
+          "shift": "白班",
+          "slot": 0,
+          "candidate_id": "RM-96",
+          "release_at": "2026-11-29T10:00:00+08:00"
+        }
+      ]
+    },
+    "orders": [
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-026",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        }
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-027",
+          "latest_release": "2026-11-29T13:30:00+08:00"
+        },
+        "include_inventory": [
+          "RM-14",
+          "RM-55"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-028",
+          "latest_release": "2026-11-29T13:30:00+08:00"
+        },
+        "include_inventory": [
+          "RM-07"
+        ],
+        "substitutions": [
+          {
+            "original": "D2",
+            "alternate": "SKD11",
+            "rating": 4,
+            "approval": "HT-062",
+            "added_hours": 2,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "SKD11",
+            "alternate": "CR12MOV",
+            "rating": 5,
+            "approval": "HT-077",
+            "added_hours": 2,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": false
+          },
+          {
+            "original": "CR12MOV",
+            "alternate": "D2",
+            "rating": 2,
+            "approval": "HT-064",
+            "added_hours": 1,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "D2",
+            "alternate": "H13",
+            "rating": 9,
+            "approval": "HT-012",
+            "added_hours": 4,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2026-11-29T09:59:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          },
+          {
+            "original": "D2",
+            "alternate": "CR12MOV",
+            "rating": 12,
+            "approval": "HT-099",
+            "added_hours": 0,
+            "valid_from": "2026-11-01T08:30:00+08:00",
+            "valid_until": "2027-01-31T18:00:00+08:00",
+            "furnace": "H-F2",
+            "critical_allowed": true
+          }
+        ],
+        "inventory_overrides": [
+          {
+            "id": "RM-07",
+            "ready": "2026-11-29T11:00:00+08:00"
+          }
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-029",
+          "latest_release": "2026-11-29T13:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-51",
+          "RM-57"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-030",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-03"
+        ]
+      },
+      {
+        "base": "normal",
+        "order": {
+          "id": "ZF-MJ-1129-031",
+          "latest_release": "2026-11-29T18:00:00+08:00"
+        },
+        "include_inventory": [
+          "RM-14"
+        ],
+        "inventory_overrides": [
+          {
+            "id": "RM-14",
+            "stock": 4,
+            "reserved": 2
+          }
+        ]
+      }
+    ],
+    "furnace_runs": [
+      {
+        "id": "H-F2-B-00",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T08:00:00+08:00",
+        "end": "2026-11-29T10:00:00+08:00",
+        "slots": 1,
+        "state": "已开炉",
+        "booked": [
+          {
+            "order_id": "ZF-MJ-1128-019",
+            "slot": 0,
+            "candidate_id": "RM-96",
+            "release_at": "2026-11-29T10:00:00+08:00"
+          }
+        ]
+      },
+      {
+        "id": "H-F2-B-01",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T12:30:00+08:00",
+        "end": "2026-11-29T13:30:00+08:00",
+        "slots": 2,
+        "state": "待开炉",
+        "booked": []
+      },
+      {
+        "id": "H-F2-B-02",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T14:00:00+08:00",
+        "end": "2026-11-29T17:00:00+08:00",
+        "slots": 1,
+        "state": "待开炉",
+        "booked": []
+      },
+      {
+        "id": "H-F2-B-03",
+        "furnace": "H-F2",
+        "shift": "白班",
+        "start": "2026-11-29T18:00:00+08:00",
+        "end": "2026-11-29T21:00:00+08:00",
+        "slots": 1,
+        "state": "待开炉",
+        "booked": []
+      }
+    ],
+    "publish_failure": "MES 签审接口超时，本次发布未确认"
+  }
+}

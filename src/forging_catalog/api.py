@@ -5,9 +5,10 @@ from fastapi import Body, FastAPI, HTTPException, Query, Request
 from fastapi.responses import FileResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from .exports import evidence_json, outcomes_jsonl, shortlist_csv
+from .exports import evidence_json, outcomes_jsonl, shortlist_csv, shift_release_csv
+from .heat_schedule.service import build_shift
 from .pipeline import cases, execute, replay
-from .work_order import CODE, MODULES, PROJECT, ROLE, UI
+from .work_order import CODE, MODULES, PROJECT, ROLE, SHIFT_MODULE, UI
 
 app = FastAPI(title=PROJECT, summary=ROLE, docs_url=None, redoc_url=None)
 Limit = Annotated[int, Query(ge=1, le=100)]
@@ -31,7 +32,8 @@ def list_cases():
 
 @app.get('/api/modules')
 def list_modules():
-    return [{'key': key, **meta} for key, meta in MODULES.items()]
+    return [{'key': key, **meta} for key, meta in MODULES.items()] + \
+        [{'key': 'heat_schedule', **SHIFT_MODULE}]
 
 
 @app.get('/api/replay/{case_key}')
@@ -59,6 +61,43 @@ def stage_evidence(stage: str, case_key: str = 'normal', query: Annotated[str | 
         return {'run_id': report['run_id'], 'stage': stage, 'evidence': report['stages'][stage]}
     except (KeyError, ValueError, TypeError) as error:
         raise request_error(error) from error
+
+
+@app.get('/api/shift')
+def shift_replay(case_key: str = 'day'):
+    try:
+        return build_shift(_shift_request(case_key))
+    except (KeyError, ValueError, TypeError) as error:
+        raise request_error(error) from error
+
+
+@app.post('/api/shift')
+def shift_plan(case: Annotated[dict, Body()]):
+    try:
+        return build_shift(case)
+    except KeyError as error:
+        raise HTTPException(422, '缺少必要业务字段：' + str(error.args[0])) from error
+    except (ValueError, TypeError, OverflowError, ArithmeticError) as error:
+        raise request_error(error) from error
+
+
+@app.get('/api/shift/{case_key}.csv')
+def shift_release(case_key: str):
+    try:
+        outcome = build_shift(_shift_request(case_key))
+    except (KeyError, ValueError, TypeError) as error:
+        raise request_error(error) from error
+    name = f'{CODE}-shift-{outcome["release"]["published"].get("version", 0)}.csv'
+    return Response(shift_release_csv(outcome), media_type='text/csv',
+                    headers={'Content-Disposition': f'attachment; filename="{name}"'})
+
+
+def _shift_request(case_key):
+    from .heat_schedule.samples import shift_cases
+    samples = shift_cases()
+    if case_key not in samples:
+        raise KeyError(case_key)
+    return samples[case_key]
 
 
 for key, metadata in MODULES.items():

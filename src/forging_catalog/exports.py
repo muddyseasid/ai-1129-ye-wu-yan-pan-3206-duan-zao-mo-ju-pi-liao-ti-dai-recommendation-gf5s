@@ -1,3 +1,4 @@
+from dataclasses import asdict
 from csv import DictWriter
 from io import StringIO
 from json import dumps
@@ -32,3 +33,22 @@ def outcomes_jsonl(report):
 
 def evidence_json(report):
     return dumps(report, ensure_ascii=False, sort_keys=True, indent=2) + '\n'
+
+
+SHIFT_FIELDS = ['order_id', 'run_id', 'shift', 'slot', 'candidate_id', 'heat', 'grade', 'furnace',
+                'route_rules', 'route_risk', 'readiness', 'release_at', 'route_switched', 'deferred',
+                'carried', 'reason']
+
+
+def shift_release_csv(outcome):
+    """导出当前发布的放行单；未排工单单独列在末尾并写清原因。"""
+    document = outcome['release']['published']
+    entries = list(document.get('entries', ())) if document else []
+    placed = [entry for entry in entries]
+    unplaced = [{'order_id': row['order_id'], 'reason': row['reason']} for row in outcome['unplaced']]
+    target = StringIO(newline='')
+    writer = DictWriter(target, fieldnames=SHIFT_FIELDS, lineterminator='\r\n')
+    writer.writeheader()
+    writer.writerows({key: csv_cell(row.get(key)) for key in SHIFT_FIELDS} for row in placed)
+    writer.writerows({key: csv_cell(row.get(key)) for key in SHIFT_FIELDS} for row in unplaced)
+    return target.getvalue()

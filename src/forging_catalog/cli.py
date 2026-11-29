@@ -3,9 +3,11 @@ import json
 from pathlib import Path
 import sys
 
-from .exports import evidence_json, outcomes_jsonl, shortlist_csv
+from .exports import evidence_json, outcomes_jsonl, shift_release_csv, shortlist_csv
+from .heat_schedule.samples import shift_cases
+from .heat_schedule.service import build_shift
 from .pipeline import cases, execute, replay
-from .work_order import MODULES, PROJECT
+from .work_order import MODULES, PROJECT, SHIFT_MODULE
 
 
 def parser():
@@ -25,6 +27,10 @@ def parser():
     export = commands.add_parser('export', help='导出候选或来源证据')
     export.add_argument('case', choices=('normal', 'edge', 'empty'))
     export.add_argument('--format', choices=('csv', 'json', 'jsonl'), default='json')
+    shift = commands.add_parser('shift', help='按班次排出热处理放行单')
+    shift.add_argument('case', choices=tuple(shift_cases()), default='day', nargs='?')
+    shift.add_argument('--file', help='本地排程 JSON，- 表示标准输入')
+    shift.add_argument('--format', choices=('json', 'csv'), default='json')
     return root
 
 
@@ -35,7 +41,7 @@ def main(argv=None):
         case 'cases':
             output = {key: row['name'] for key, row in cases().items()}
         case 'modules':
-            output = MODULES
+            output = {**MODULES, 'heat_schedule': SHIFT_MODULE}
         case 'inspect':
             output = replay(arguments.case, through=arguments.module)['stages'][arguments.module]
         case 'replay':
@@ -47,6 +53,17 @@ def main(argv=None):
             formats = {'csv': shortlist_csv, 'json': evidence_json, 'jsonl': outcomes_jsonl}
             sys.stdout.write(formats[arguments.format](replay(arguments.case)))
             return
+        case 'shift':
+            if arguments.file:
+                raw = sys.stdin.read() if arguments.file == '-' else Path(arguments.file).read_text(encoding='utf-8')
+                request = json.loads(raw)
+            else:
+                request = shift_cases()[arguments.case]
+            outcome = build_shift(request)
+            if arguments.format == 'csv':
+                sys.stdout.write(shift_release_csv(outcome))
+                return
+            output = outcome
     print(json.dumps(output, ensure_ascii=False, allow_nan=False, indent=2))
 
 
